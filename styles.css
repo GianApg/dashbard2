@@ -1,0 +1,206 @@
+/* ========== VARIABLES Y GENERALES ========== */
+:root {
+    --primary-color: #18BC9C;
+    --dark-color: #2C3E50;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    padding-top: 56px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+/* ========== NAVEGACIÓN ========== */
+.navbar {
+    padding: 1rem 0;
+    transition: all 0.3s;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav-link {
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    background: var(--primary-color);
+    padding: 150px 0 100px;
+}
+
+.avatar-icon i {
+    font-size: 200px;
+    color: white;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.3));
+}
+
+/* ========== DIVIDERS ========== */
+.divider, .divider-dark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.divider i, .divider-dark i {
+    font-size: 1.5rem;
+}
+
+.divider-line {
+    width: 100px;
+    height: 4px;
+    background: white;
+    border-radius: 2px;
+}
+
+.divider-dark .divider-line {
+    background: var(--dark-color);
+}
+
+.divider-dark i {
+    color: var(--dark-color);
+}
+
+/* ========== PORTAFOLIO CON ICONOS ========== */
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    background: var(--primary-color);
+    transition: all 0.3s;
+    min-height: 250px;
+}
+
+.portfolio-icon-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    color: white;
+    padding: 2rem;
+}
+
+.portfolio-icon-box i {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    transition: transform 0.3s;
+}
+
+.portfolio-icon-box h5 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.portfolio-item:hover {
+    background: #15a085;
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.portfolio-item:hover .portfolio-icon-box i {
+    transform: scale(1.2);
+}
+
+/* ========== ACERCA DE ========== */
+.bg-primary {
+    background: var(--primary-color) !important;
+}
+
+/* ========== CONTACTO ========== */
+.input-group-text {
+    background: transparent;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    border-radius: 0;
+}
+
+.form-control {
+    border-radius: 0;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: none;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    border: none;
+    padding: 1rem 2rem;
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    background: #15a085;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background: var(--dark-color) !important;
+}
+
+.footer-icon i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.btn-social {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0 5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.btn-social:hover {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.copyright {
+    background: #1a252f;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 60px;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .avatar-icon i {
+        font-size: 150px;
+    }
+    
+    .portfolio-icon-box {
+        height: 200px;
+    }
+    
+    .portfolio-icon-box i {
+        font-size: 4rem;
+    }
+}
